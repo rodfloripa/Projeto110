@@ -1,6 +1,6 @@
 
 
-# Template IA - Production Ready
+# Template IA - Para Produção
 
 Template base estruturado para projetos de Inteligência Artificial e pipelines de processamento de documentos, com geração de embeddings, configuração centralizada, validação de dados e logging padronizado. A arquitetura foi organizada para facilitar a manutenção, a escalabilidade e a integração com diferentes ambientes de execução, incluindo ambientes locais, Databricks e AWS.
 
