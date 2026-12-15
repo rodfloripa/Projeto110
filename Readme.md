@@ -125,4 +125,4 @@ make test
 
 </div>
 
-**Observação:** mantive a estrutura e os comandos informados, sem presumir funcionalidades adicionais no código. Também corrigi o endereço do repositório para URL direta, sem a sintaxe de link Markdown dentro do bloco de código.
+
